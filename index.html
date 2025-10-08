@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deeksha - Personal Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="profile-header">
+      <div class="profile-image">
+        <img src="dee.png"id="profilePic">
+      </div>
+      <h1 class="profile-name">Deeksha</h1>
+      <div class="animated-hearts">
+        <span class="heart">💖</span>
+        <span class="heart">💖</span>
+        <span class="heart">💖</span>
+      </div>
+    </header>
+
+    <main class="profile-content">
+      <section class="about-section">
+        <h2>About Me</h2>
+        <p class="about-text">
+          Hi! I'm Deeksha, a passionate and creative individual who loves exploring new opportunities and connecting with amazing people. I believe in living life to the fullest, embracing challenges, and spreading positivity wherever I go. Always eager to learn, grow, and make meaningful contributions to everything I do.
+        </p>
+      
+      </section>
+
+      <section class="contact-section">
+        <h2>Contact Details</h2>
+        <div class="contact-grid">
+          <div class="contact-item" onclick="copyToClipboard('deeksha6047@gmail.com')">
+            <span class="contact-icon">📧</span>
+            <div class="contact-info">
+              <strong>Email</strong>
+              <p>deeksha@email.com</p>
+            </div>
+          </div>
+          
+          <div class="contact-item" onclick="copyToClipboard('+91 98765 43210')">
+            <span class="contact-icon">📱</span>
+            <div class="contact-info">
+              <strong>Phone</strong>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          
+          <div class="contact-item" onclick="openLink('https://linkedin.com/in/deeksharn')">
+            <span class="contact-icon">💼</span>
+            <div class="contact-info">
+              <strong>LinkedIn</strong>
+              <p>linkedin.com/in/deeksharn</p>
+            </div>
+          </div>
+          
+          <div class="contact-item" onclick="openLink('https://instagram.com/deeksha')">
+            <span class="contact-icon">📸</span>
+            <div class="contact-info">
+              <strong>Instagram</strong>
+              <p>@izz.dee</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="floating-elements">
+      <div class="floating-shape shape1"></div>
+      <div class="floating-shape shape2"></div>
+      <div class="floating-shape shape3"></div>
+    </div>
+  </div>
+
+  <div id="notification" class="notification">
+    <span id="notificationText"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
